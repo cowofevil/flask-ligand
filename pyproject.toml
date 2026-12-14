@@ -90,7 +90,7 @@ mypy = [
 ]
 test= [
     "pg8000==1.31.5",
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "pytest-mock==3.16.0",
     "tox==4.60.1",
     "tox-uv==1.36.1",
@@ -307,7 +307,7 @@ gen-docs = [
 # KEEP THIS IN SYNC WITH TEST DEPENDENCIES!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
 dependencies = [
     "pg8000==1.31.5",
-    "pytest==9.1.1",
+    "pytest==9.2.0",
     "pytest-mock==3.16.0",
     "tox==4.56.1",
     "tox-uv==1.35.2",
